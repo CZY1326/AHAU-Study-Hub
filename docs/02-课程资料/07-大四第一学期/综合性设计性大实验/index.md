@@ -8,7 +8,7 @@
 > 请勿手动编辑标记区间内的内容。
 
 <!-- FILES:START -->
-### 课件（6）
+### 课件（8）
 
 | 文件 | 类型 | 大小 | 操作 |
 | :--- | :---: | ---: | :--- |
@@ -18,6 +18,8 @@
 | 4.实验四复合花茶实验.pdf | PDF | 3.3 MB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/07-%E5%A4%A7%E5%9B%9B%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E7%BB%BC%E5%90%88%E6%80%A7%E8%AE%BE%E8%AE%A1%E6%80%A7%E5%A4%A7%E5%AE%9E%E9%AA%8C/%E8%AF%BE%E4%BB%B6/4.%E5%AE%9E%E9%AA%8C%E5%9B%9B%E5%A4%8D%E5%90%88%E8%8A%B1%E8%8C%B6%E5%AE%9E%E9%AA%8C.pdf" target="_blank" rel="noopener">在线查看</a> |
 | 5.实验五TBtools.txt | 文本 | 0 B | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/07-%E5%A4%A7%E5%9B%9B%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E7%BB%BC%E5%90%88%E6%80%A7%E8%AE%BE%E8%AE%A1%E6%80%A7%E5%A4%A7%E5%AE%9E%E9%AA%8C/%E8%AF%BE%E4%BB%B6/5.%E5%AE%9E%E9%AA%8C%E4%BA%94TBtools.txt" target="_blank" rel="noopener">在线查看</a> |
 | 6.实验六营养液.pdf | PDF | 521 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/07-%E5%A4%A7%E5%9B%9B%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E7%BB%BC%E5%90%88%E6%80%A7%E8%AE%BE%E8%AE%A1%E6%80%A7%E5%A4%A7%E5%AE%9E%E9%AA%8C/%E8%AF%BE%E4%BB%B6/6.%E5%AE%9E%E9%AA%8C%E5%85%AD%E8%90%A5%E5%85%BB%E6%B6%B2.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 7.实验七基质测定.pdf | PDF | 833 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/07-%E5%A4%A7%E5%9B%9B%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E7%BB%BC%E5%90%88%E6%80%A7%E8%AE%BE%E8%AE%A1%E6%80%A7%E5%A4%A7%E5%AE%9E%E9%AA%8C/%E8%AF%BE%E4%BB%B6/7.%E5%AE%9E%E9%AA%8C%E4%B8%83%E5%9F%BA%E8%B4%A8%E6%B5%8B%E5%AE%9A.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 8.实验八提取及亚细胞定位.pdf | PDF | 199 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/07-%E5%A4%A7%E5%9B%9B%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E7%BB%BC%E5%90%88%E6%80%A7%E8%AE%BE%E8%AE%A1%E6%80%A7%E5%A4%A7%E5%AE%9E%E9%AA%8C/%E8%AF%BE%E4%BB%B6/8.%E5%AE%9E%E9%AA%8C%E5%85%AB%E6%8F%90%E5%8F%96%E5%8F%8A%E4%BA%9A%E7%BB%86%E8%83%9E%E5%AE%9A%E4%BD%8D.pdf" target="_blank" rel="noopener">在线查看</a> |
 
 ### 试卷与答案（3）
 
