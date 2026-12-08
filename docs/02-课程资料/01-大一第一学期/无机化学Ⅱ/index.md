@@ -41,7 +41,7 @@
 | 文件 | 类型 | 大小 | 操作 |
 | :--- | :---: | ---: | :--- |
 | 无机化学复习题.doc | DOC | 99 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/01-%E5%A4%A7%E4%B8%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E2%85%A1/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E5%A4%8D%E4%B9%A0%E9%A2%98.doc" download>下载</a> |
-| 无机化学Ⅱ学习指导.pdf | PDF | 613 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/01-%E5%A4%A7%E4%B8%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E2%85%A1/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E2%85%A1%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%AF%BC.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 无机化学Ⅱ学习指导.pdf | PDF | 617 KB | <a href="/02-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/01-%E5%A4%A7%E4%B8%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E2%85%A1/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6%E2%85%A1%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%AF%BC.pdf" target="_blank" rel="noopener">在线查看</a> |
 
 ::: tip 关于下载
 PDF 与图片可直接在浏览器里**在线查看**；PPT / Word / Excel / 压缩包点「下载」后用本地软件打开。
