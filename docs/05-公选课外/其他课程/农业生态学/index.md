@@ -23,7 +23,7 @@
 
 | 文件 | 类型 | 大小 | 操作 |
 | :--- | :---: | ---: | :--- |
-| 《农业生态学》课程论文要求.pdf | PDF | 37 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6%E3%80%8B%E8%AF%BE%E7%A8%8B%E8%AE%BA%E6%96%87%E8%A6%81%E6%B1%82.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 《农业生态学》课程论文要求.pdf | PDF | 41 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6%E3%80%8B%E8%AF%BE%E7%A8%8B%E8%AE%BA%E6%96%87%E8%A6%81%E6%B1%82.pdf" target="_blank" rel="noopener">在线查看</a> |
 | 《农业生态学》论文加纸.pdf | PDF | 424 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6%E3%80%8B%E8%AE%BA%E6%96%87%E5%8A%A0%E7%BA%B8.pdf" target="_blank" rel="noopener">在线查看</a> |
 | 《农业生态学》论文纸.pdf | PDF | 768 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E5%86%9C%E4%B8%9A%E7%94%9F%E6%80%81%E5%AD%A6%E3%80%8B%E8%AE%BA%E6%96%87%E7%BA%B8.pdf" target="_blank" rel="noopener">在线查看</a> |
 

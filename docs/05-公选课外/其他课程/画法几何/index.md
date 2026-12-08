@@ -12,8 +12,8 @@
 
 | 文件 | 类型 | 大小 | 操作 |
 | :--- | :---: | ---: | :--- |
-| 《画法几何》2022-2023-1（A卷）试卷.pdf | PDF | 628 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95%E3%80%8B2022-2023-1%EF%BC%88A%E5%8D%B7%EF%BC%89%E8%AF%95%E5%8D%B7.pdf" target="_blank" rel="noopener">在线查看</a> |
-| 《画法几何》2024-2025-1（A卷）车辆工程.pdf | PDF | 824 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95%E3%80%8B2024-2025-1%EF%BC%88A%E5%8D%B7%EF%BC%89%E8%BD%A6%E8%BE%86%E5%B7%A5%E7%A8%8B.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 《画法几何》2012-2013-1（A卷）试卷.pdf | PDF | 656 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95%E3%80%8B2012-2013-1%EF%BC%88A%E5%8D%B7%EF%BC%89%E8%AF%95%E5%8D%B7.pdf" target="_blank" rel="noopener">在线查看</a> |
+| 《画法几何》2024-2025-1（A卷）车辆工程.pdf | PDF | 828 KB | <a href="/05-%E5%85%AC%E9%80%89%E8%AF%BE%E5%A4%96/%E5%85%B6%E4%BB%96%E8%AF%BE%E7%A8%8B/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95/%E8%AF%95%E5%8D%B7%E4%B8%8E%E7%AD%94%E6%A1%88/%E3%80%8A%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95%E3%80%8B2024-2025-1%EF%BC%88A%E5%8D%B7%EF%BC%89%E8%BD%A6%E8%BE%86%E5%B7%A5%E7%A8%8B.pdf" target="_blank" rel="noopener">在线查看</a> |
 
 ::: tip 关于下载
 PDF 与图片可直接在浏览器里**在线查看**；PPT / Word / Excel / 压缩包点「下载」后用本地软件打开。
